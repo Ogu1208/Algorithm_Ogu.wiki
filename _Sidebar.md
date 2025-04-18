@@ -1,5 +1,6 @@
 ## :house: 1. Home
 - [알고리즘 스터디](https://github.com/Ogu1208/Algorithm_Ogu/wiki)
+- [코드 스니펫](https://github.com/Ogu1208/Algorithm_Ogu/wiki/%EC%BD%94%EB%93%9C-%EC%8A%A4%EB%8B%88%ED%8E%AB)
 
 ## 📚 : 2. 탐색
 - [DFS/BFS](https://github.com/Ogu1208/Algorithm_Ogu/wiki/DFS-BFS)
