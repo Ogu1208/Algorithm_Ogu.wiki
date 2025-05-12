@@ -21,3 +21,6 @@
 - [이진 트리]
 - [트라이]
 - [세그먼트 트리]
+
+## 📚 : 5. 정렬
+- [정렬](https://github.com/Ogu1208/Algorithm_Ogu/wiki/%EC%A1%8D%EB%A0%AC)
